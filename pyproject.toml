@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mover"
-version = "0.4.0"
+version = "0.4.1"
 description = "Official implementation of MoVer: Motion Verification for Motion Graphics Animations"
 readme = "README.md"
 requires-python = ">=3.10,<3.13"
@@ -90,7 +90,7 @@ exclude = ["tests*", "mover.composers*"]
 [project.optional-dependencies]
 full = [
     "jacinle>=1.0.4,<2",
-    "lark>=1.3.1,<2",
+    "lark>=1.2.2,<2",
     "pyrealb>=3.2.4,<4",
     "PyYAML>=6.0.2,<7",
     "torch>=2.7.1,<3",
@@ -102,7 +102,7 @@ dev = [
     "tree-sitter-language-pack>=0.8.0",
     "ipykernel>=6.29.5",
     "jacinle>=1.0.4,<2",
-    "lark>=1.3.1,<2",
+    "lark>=1.2.2,<2",
     "pyrealb>=3.2.4,<4",
     "PyYAML>=6.0.2,<7",
     "torch>=2.7.1,<3",
